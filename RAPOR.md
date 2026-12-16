@@ -171,3 +171,19 @@ V2 ile kaybedilen senaryolar — yok.
 Fazladan kayıtları azaltmak için ikinci bir denetimde her satırın gerçekten bir yükümlülük içerip içermediğini sınarım.
 
 Aynı model ve çıktı denetimi kullanıldı. V2’de rol, örnek ve kısıtlar birlikte değişti. Her birinin etkisini ayrı ölçmek için bir sonraki deneyde her seferinde tek bileşeni kaldırmak gerekir.
+
+
+## Uygulama ve deney ekran görüntüleri
+
+![Bağımsız web uygulaması — kurallı deneme modu; aynı saatteki iki etkinlik ve çakışma uyarısı.](screenshots/web-arayuzu.png)
+
+*Şekil 1. Bağımsız web uygulaması — kurallı deneme modu; aynı saatteki iki etkinlik ve çakışma uyarısı.*
+
+![Colab üzerinde Qwen2.5 7B ile V2 promptunun gerçek analiz çıktısı.](screenshots/llm-analizi.png)
+
+*Şekil 2. Colab üzerinde Qwen2.5 7B ile V2 promptunun gerçek analiz çıktısı.*
+
+![Colab deney çıktısı: V1 ve V2 için geliştirme ve ayrı sınama kümelerindeki tam eşleşme sonuçları.](screenshots/deney-sonuclari.png)
+
+*Şekil 3. Colab deney çıktısı: V1 ve V2 için geliştirme ve ayrı sınama kümelerindeki tam eşleşme sonuçları.*
+
