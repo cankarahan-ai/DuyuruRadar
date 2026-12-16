@@ -1,0 +1,23 @@
+test_cases (test_experiment.Evaluation.test_cases) ... ok
+test_f1 (test_experiment.Evaluation.test_f1) ... ok
+test_summary (test_experiment.Evaluation.test_summary) ... ok
+test_collision (test_radar.TestRadar.test_collision) ... ok
+test_dates (test_radar.TestRadar.test_dates) ... ok
+test_deduplicate (test_radar.TestRadar.test_deduplicate) ... ok
+test_http (test_radar.TestRadar.test_http) ... 127.0.0.1 - - [16/Dec/2026 20:49:37] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 20:49:37] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 20:49:37] "GET /ui.js HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 20:49:37] "GET /examples HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 20:49:37] "POST /analyze HTTP/1.1" 200 -
+ok
+test_invalid_reference (test_radar.TestRadar.test_invalid_reference) ... ok
+test_missing (test_radar.TestRadar.test_missing) ... ok
+test_mock_ollama (test_radar.TestRadar.test_mock_ollama) ... ok
+test_no_model_date (test_radar.TestRadar.test_no_model_date) ... ok
+test_score (test_radar.TestRadar.test_score) ... ok
+test_size (test_radar.TestRadar.test_size) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.517s
+
+OK

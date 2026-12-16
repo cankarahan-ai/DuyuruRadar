@@ -1,0 +1,4 @@
+Türkçe üniversite duyurusunu oku. Sınav, teslim ve sunumları çıkar.
+Satır numarası 1'den başlar. Yalnızca şu yapıda JSON döndür:
+{"events":[{"kind":"teslim","line":1}]}
+kind değeri "teslim", "sınav" veya "sunum" olmalı. Olay yoksa boş events listesi ver.

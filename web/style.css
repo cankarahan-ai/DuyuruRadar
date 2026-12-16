@@ -1,0 +1,31 @@
+*{box-sizing:border-box}body{margin:0;background:#f3f5ef;color:#172f2b;font:16px/1.5 'Segoe UI',Arial,sans-serif}
+.bar,main{max-width:1120px;width:91%;margin:auto}header{border-bottom:1px solid #d5ddd6}
+.bar,.line,.brand{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.bar{height:74px}.brand{font-size:22px;letter-spacing:-.85px;font-weight:750}.brand svg{color:#08755e}
+.eyebrow{margin:38px 0 6px;font-size:11px;font-weight:bold;color:#08755e;letter-spacing:2px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4.6vw,54px);letter-spacing:-.055em;line-height:1.12}
+.lead{margin:10px 0 26px;color:#52645f}.grid{display:grid;grid-template-columns:1fr 1.08fr;gap:20px;align-items:start}
+section,dialog{background:#fff;border:1px solid #dce2d9;border-radius:20px;padding:25px;min-width:0;box-shadow:0 5px 15px #1b443405}
+.results{min-height:385px}h2{font-size:21px;letter-spacing:-.6px}button,select,textarea{font:inherit;color:inherit}
+button{background:none;cursor:pointer;border:0;font-size:14px;color:#086552;font-weight:600;padding:6px}
+button:hover{text-decoration:underline}button:disabled{opacity:.6;cursor:wait}
+label{display:block;font-size:14px;font-weight:600;margin:18px 0 6px}
+select,textarea{width:100%;background:white;border:1px solid #ccd6cd;padding:10px 12px;font-size:15px;border-radius:10px}
+textarea{display:block;line-height:1.65;margin:12px 0 6px;min-height:170px;resize:vertical}
+:focus-visible{outline:3px solid #409b83;outline-offset:2px}
+.secondary,footer{font-size:13px;color:#596e66}#hint{margin:9px 0 16px}
+#run,dialog button{background:#075946;color:white;padding:13px 18px;border-radius:11px;font-size:16px}
+#run{width:100%;display:flex;justify-content:space-between}#run:hover{background:#064338}
+.status{font-size:14px;margin:15px 0;color:#4a6259;font-weight:600}
+.warn,.empty,.failure{background:#fff1d5;color:#795012;padding:13px 15px;font-size:14px;border-radius:11px;margin:14px 0}
+.empty{background:#f2f5f1;color:#50645c}.failure{background:#feece4;color:#8a321d}
+article{border-top:1px solid #dde4dd;padding:18px 0 12px}
+article h3{font-size:19px;letter-spacing:-.35px;margin:7px 0}article blockquote{margin:6px 0;border-left:2px solid #abc1b6;padding-left:12px;font-size:14px;color:#485c57;overflow-wrap:anywhere}
+.tag{background:#d9f2e8;color:#00614f;padding:3px 10px;font-weight:bold;font-size:13px;border-radius:10px}
+.exam{background:#eee8ff;color:#59449a}.talk{background:#e7efff;color:#3a5592}
+footer{padding:22px 0 40px}dialog{max-width:min(500px,90vw);color:inherit}dialog::backdrop{background:#152c27aa}dialog p{margin:15px 0}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.eyebrow{margin-top:25px}section{padding:18px}.brand{font-size:18px}.bar{height:64px}.results{min-height:200px}}
+
+/* Explicit foreground colors also work inside dark notebook hosts. */
+:root{color-scheme:light}
+body,main,section,dialog,h1,h2,h3,article h3{color:#172f2b}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duyuru Radar · Akademik takvim</title><link rel="stylesheet" href="/style.css"><script defer src="/ui.js"></script></head>
+<body>
+<header><div class="bar">
+<div class="brand"><svg viewBox="0 0 36 36" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="18" cy="18" r="16"/><path d="M27 18a9 9 0 1 1-9-9m0 9L30 6"/><circle cx="18" cy="18" r="2" fill="currentColor"/></svg>Duyuru Radar</div>
+<button id="help">Nasıl çalışır?</button></div></header>
+<main>
+<p class="eyebrow">AKADEMİK TAKVİM</p>
+<h1>Duyurudan takvime.</h1>
+<p class="lead">Sınav, teslim ve sunum tarihlerini bul. Çakışmaları kaynak metinde kontrol et.</p>
+<div class="grid">
+<section><div class="line"><h2>Duyuru metni</h2><button id="clear">Temizle</button></div>
+<label for="example">Örnek senaryo</label>
+<select id="example"></select>
+<textarea aria-label="Duyuru" id="text" maxlength="5000" placeholder="Duyurunu buraya yapıştır. Her olay ve tarihi aynı satırda olsun."></textarea>
+<div class="line secondary"><span>Her olay için ayrı satır kullan.</span><span id="count"></span></div>
+<label for="mode">Analiz yöntemi</label>
+<select id="mode">
+<option value="rules">Kurallı deneme · Model gerektirmez</option>
+<option value="v1">V1 · Zero-shot</option>
+<option value="v2">V2 · Rol + örnekler + JSON</option>
+<option value="compare">V1 ve V2’yi karşılaştır</option>
+</select>
+<p class="secondary" id="hint"></p>
+<button id="run">Duyuruyu incele <span aria-hidden="true">→</span></button>
+</section>
+<section class="results"><div class="line"><h2>Takvim özeti</h2><button id="download" hidden>JSON indir ↓</button></div>
+<div id="out" aria-live="polite"></div></section>
+</div>
+<footer>Yerel çalışma alanı · Çıktıları asıl duyuruyla doğrula.</footer>
+</main>
+<dialog id="info"><h2>Nasıl çalışır?</h2>
+<p>Metin kutusuna bir veya birkaç duyuru yapıştır. Her iş ve tarihi aynı satırda tut. Örneğin “Rapor teslimi 18 Aralık 2026 saat 13.45.”</p>
+<p><b>Kurallı deneme</b> anahtar kelimelere bakar. Dolaylı anlatımı kaçırabilir. Örneklerde “Dolaylı ifade”yi dene.</p>
+<p><b>V1 ve V2</b> yerel Ollama modelini kullanır. Model, olay türünü ve kanıt satırını seçer. Uygulama tarih ve saati o satırdan okur. Çift kayıt veya aynı saat uyarısını kendin kontrol et.</p>
+<p>Karşılaştırma aynı girdiyi iki ayrı prompt ile işler. JSON indir düğmesi, kaynak satırlarını da içeren sonuçları kaydeder.</p>
+<form method="dialog"><button>Tamam</button></form></dialog>
+</body></html>
